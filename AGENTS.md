@@ -1,2 +1,5 @@
 # My-uniuni agent instructions
 Mandatory: read EVIDENCE-FIRST.md (E01–E08) before substantive research, planning, recommendations, skill/workflow creation or implementation. Use official university/programme and scholarship provider documents for requirements, fees and deadlines; use academic and professional evidence for methods and career analysis; verify current cycles, curriculum and funding separately. Do not infer admission or funding probability from incomplete data, fabricate applicant experiences or substitute AI-generated essays for actual precedents. Personalize from verified user constraints and examples. Every new skill inherits the common policy.
+
+## Knowledge registry access
+If the owner provides an authorized private shared source registry in the runtime, retrieve relevant study-abroad and career sources before searching new sources. Keep private locator/configuration and applicant data outside this public repository. Reverify intake, costs and scholarship terms, record allowed metadata only, and report missing access rather than claiming a saved update. No private registry address or data belongs here.
